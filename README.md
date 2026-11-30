@@ -26,8 +26,8 @@ git --version
 
 ```bash
 # Tải code về máy
-git clone https://github.com/soncao199/amfinlab.git
-cd amfinlab
+git clone https://github.com/soncao199/AMFinLab.git
+cd AMFinLab
 
 # Tạo "môi trường ảo" để cài thư viện riêng cho dự án
 python -m venv .venv
@@ -61,7 +61,7 @@ python manage.py createsuperuser
 ### 3. Chạy website (mỗi lần muốn dùng)
 
 ```bash
-cd amfinlab
+cd AMFinLab
 source .venv/bin/activate        # Windows: .venv\Scripts\Activate.ps1
 python manage.py runserver
 ```
