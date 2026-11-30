@@ -77,7 +77,14 @@ AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.NumericPasswordValidator"},
 ]
 
+# Ngôn ngữ: mặc định tiếng Việt, người dùng có thể chuyển sang tiếng Anh
+# bằng nút chọn ngôn ngữ trên trang admin.
 LANGUAGE_CODE = "vi"
+LANGUAGES = [
+    ("vi", "Tiếng Việt"),
+    ("en", "English"),
+]
+LOCALE_PATHS = [BASE_DIR / "locale"]
 TIME_ZONE = "Asia/Ho_Chi_Minh"
 USE_I18N = True
 USE_TZ = True
@@ -105,4 +112,10 @@ UNFOLD = {
     "SITE_TITLE": "AM Fin Lab Admin",
     "SITE_HEADER": "AM Fin Lab",
     "SITE_SYMBOL": "monitoring",
+    # Hiện nút chọn ngôn ngữ (Tiếng Việt / English)
+    "SHOW_LANGUAGES": True,
+    "LANGUAGE_FLAGS": {
+        "vi": "🇻🇳",
+        "en": "🇬🇧",
+    },
 }

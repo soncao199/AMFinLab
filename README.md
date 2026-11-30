@@ -69,6 +69,9 @@ python manage.py runserver
 Mở trình duyệt vào **<http://127.0.0.1:8000/admin/>** và đăng nhập bằng tài khoản vừa tạo.
 Bấm `Ctrl + C` trong cửa sổ dòng lệnh để tắt server.
 
+**Đổi ngôn ngữ (Tiếng Việt / English):** bấm vào tên tài khoản ở góc dưới bên trái,
+rồi chọn 🇻🇳 Tiếng Việt hoặc 🇬🇧 English. Trang mặc định là tiếng Việt và sẽ nhớ lựa chọn của bạn.
+
 ### Cập nhật code mới
 
 Khi có code mới trên GitHub:
@@ -85,6 +88,7 @@ python manage.py migrate
 amfinlab/
 ├── config/            # Cấu hình chung của Django (settings, urls)
 ├── templates/         # Giao diện HTML tùy chỉnh (sẽ dùng sau)
+├── locale/            # Bản dịch Việt / Anh cho phần tự viết (sẽ dùng sau)
 ├── manage.py          # Công cụ dòng lệnh của Django
 ├── requirements.txt   # Danh sách thư viện cần cài
 └── .env.example       # File cấu hình mẫu (copy thành .env)
